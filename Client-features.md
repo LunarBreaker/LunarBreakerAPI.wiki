@@ -6,6 +6,7 @@ With the LunarBreaker API, you can display Notifications, Waypoints, Cooldown Ti
 **Table of Contents:**
 * [Holograms](#holograms)
 * [Notifications](#notifications)
+* [Nametags](#nametags)
 * [Waypoints](#waypoints)
 * [Cooldowns](#cooldowns)
 * [Emotes](#emotes)
@@ -31,6 +32,17 @@ To remove an existing hologram you use `LunarBreakerAPI.getInstance().removeHolo
 To send a notification you use `LunarBreakerAPI.getInstance().sendNotification(Player player, CBNotification notification)`
 
 Alternatively you can use `LunarBreakerAPI.getInstance().sendNotificationOrFallback(Player player, CBNotification notification, Runnable fallback)`
+
+## Nametags
+
+### Overriding a Nametag
+To override a nametage you use `LunarBreakerAPI.getInstance().overrideNametag(Player target, List<String> nametag, Player viewer)`
+
+### Resetting a Nametag
+To reset a nametage you use `LunarBreakerAPI.getInstance().resetNametag(Player target, Player viewer)`
+
+### Hide a Nametag
+To hide a nametage you use `LunarBreakerAPI.getInstance().hideNametag(Player target, Player viewer)`
 
 ## Waypoints
 
