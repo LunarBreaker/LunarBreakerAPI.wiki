@@ -13,7 +13,7 @@ The LunarBreaker API allows you to enable voice chat for your server. Voice Data
 
 #### To create voice channels, use:
 
-`LunarBreakerAPI.getInstance().createVoiceChannels(VoiceChannel channel...)`
+`LunarBreakerAPI.getInstance().createVoiceChannels(VoiceChannel... channel)`
 
 ---
 
