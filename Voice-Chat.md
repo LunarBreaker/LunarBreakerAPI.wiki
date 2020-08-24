@@ -4,7 +4,7 @@ The LunarBreaker API allows you to enable voice chat for your server. Voice Data
 
 #### To enable voice, use:
 
-`CheatBreakerAPI.getInstance().voiceEnabled(true)`
+`LunarBreakerAPI.getInstance().voiceEnabled(true)`
 
 ---
 
@@ -13,7 +13,7 @@ The LunarBreaker API allows you to enable voice chat for your server. Voice Data
 
 #### To create voice channels, use:
 
-`CheatBreakerAPI.getInstance().createVoiceChannels(VoiceChannel channel...)`
+`LunarBreakerAPI.getInstance().createVoiceChannels(VoiceChannel channel...)`
 
 ---
 
@@ -29,7 +29,7 @@ A player must be in a channel and marked as listening to receive voice data. Pla
 
 #### To mark them as listening, set their active channel by calling:
 
-`CheatBreakerAPI.getInstance().setActiveChannel(Player player, VoiceChannel channel)`
+`LunarBreakerAPI.getInstance().setActiveChannel(Player player, VoiceChannel channel)`
 
 ---
 
@@ -64,10 +64,10 @@ public class CBVoicePlugin extends JavaPlugin
     @Override
     public void onEnable()
     {
-        CheatBreakerAPI.getInstance().voiceEnabled(true);
+        LunarBreakerAPI.getInstance().voiceEnabled(true);
 
         final VoiceChannel publicVoiceChannel = new VoiceChannel("Public Channel");
-        CheatBreakerAPI.getInstance().createVoiceChannels(publicVoiceChannel);
+        LunarBreakerAPI.getInstance().createVoiceChannels(publicVoiceChannel);
 
         getServer().getPluginManager().registerEvents(
                 new Listener() {
@@ -76,7 +76,7 @@ public class CBVoicePlugin extends JavaPlugin
                     public void onPlayerJoin(PlayerJoinEvent event) {
 
                         publicVoiceChannel.addPlayer(event.getPlayer());
-                        CheatBreakerAPI.getInstance().setActiveChannel(event.getPlayer(), publicVoiceChannel);
+                        LunarBreakerAPI.getInstance().setActiveChannel(event.getPlayer(), publicVoiceChannel);
 
                     }
 
