@@ -8,6 +8,7 @@ With the LunarBreaker API, you can display Notifications, Waypoints, Cooldown Ti
 * [Notifications](#notifications)
 * [Waypoints](#waypoints)
 * [Cooldowns](#cooldowns)
+* [Emotes](#emotes)
 * [Titles and Subtitles](#titles-and-subtitles)
 
 ***
@@ -47,7 +48,12 @@ To send a client a cooldown you use `LunarBreakerAPI.getInstance().sendCooldown(
 ### Clearing Cooldowns
 To clear a cooldown use `CheatBreakerAPI.getInstance().clearCooldown(Player player, CBCooldown cooldown)`
 
+## Emotes
+
+To peform an emote use `CheatBreakerAPI.getInstance().performEmote(Player player, int emoteId)`
+
 ## Titles and Subtitles
+
 Like in newer Minecraft versions you can send titles and subtitles to users running the CheatBreaker Client and Lunar Client. Titles appear on the center of a users screen with subtitles below them.
 
 To send a client a title or subtitle you use
